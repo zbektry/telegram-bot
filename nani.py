@@ -2,8 +2,8 @@ from telegram import Update
 from telegram.ext import *
 import random
 import requests
-token = "9284088863:AAEmoRDeMnbGrqI8KXqU2ebBJ-7ZL94a88A"
-apikey = "37d35c50"
+token = 
+apikey = 
 
 async def films(update: Update, context: ContextTypes.DEFAULT_TYPE):
     title = "  ".join(context.args)
