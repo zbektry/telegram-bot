@@ -5,8 +5,8 @@ from telegram import Update
 from telegram.ext import *
 import random
 import requests
-token = "9284088863:AAEmoRDeMnbGrqI8KXqU2ebBJ-7ZL94a88A"
-apikey = "007283e569034f658e1141945262611"
+token = 
+apikey =
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Привет, я бот")
